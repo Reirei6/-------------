@@ -1,0 +1,206 @@
+:root {
+  --BackgroundCard: #FFF;
+  --nvl: 0 2px 8px rgba(0, 0, 0, 0.16);
+  --m: 12px;
+  --l: 16px;
+  --xxxl: 32px;
+  --s: 8px;
+  --xxs: 4px;
+  --xs: 6px;
+  --xl: 20px;
+  --ContrastFade: #C4C7D4;
+  --BackgroundForegroundContrast: #21222C;
+  --BackgroundContrast-fade: #E2E3E9;
+  --BackgroundContrast: #363949;
+  --ForegroundContrast-tertiary: #8A8FA8;
+}
+
+@font-face {
+  font-family: 'TT Positive';
+  src: url('/TT Hoves Pro Trial Bold.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/Inter-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/Inter-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+
+body {
+  margin: 0;
+  background-color: #f3f4f6;
+  font-family: Arial, sans-serif;
+}
+
+.modal-wrapper {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  width: 640px;
+  height: 600px;
+  background-color: var(--BackgroundCard);
+  border-radius: var(--m);
+  box-shadow: var(--nvl);
+  padding: 0;
+  margin: 0;
+}
+
+.modal_header {
+  height: 64px;
+  margin: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.modal_header h1 {
+  font-family: 'TT Positive';
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--BackgroundForegroundContrast);
+  margin: 0px;
+  padding: 18px 0px 18px var(--xxxl);
+  line-height: 28px;
+
+}
+
+.modal_close-button {
+  width: 32px;
+  height: 32px;
+  margin: var(--l) var(--s) var(--l) 0;
+  border: 0;
+  background-color: var(--BackgroundCard);
+}
+
+.modal_close-button img {
+  width: 16px;
+  height: 16px;
+}
+
+.modal_form {
+  padding: var(--l) var(--xxxl) var(--l) var(--xxxl);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form_group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s);
+}
+
+label {
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: -0.6%;
+  line-height: 20px;
+  color: var(--BackgroundForegroundContrast);
+}
+
+input {
+  box-sizing: border-box;
+  margin: 0;
+  height: 32px;
+  border: 1px solid var(--ContrastFade);
+  border-radius: var(--s);
+  padding: var(--xs) var(--xxs) var(--xs) var(--m);
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: -0.6%;
+  color: var(--ForegroundContrast-tertiary);
+}
+
+.NotImportatntStar {
+  color: var(--ForegroundContrast-tertiary);
+}
+
+.modal_add-firend-button {
+  width: 155px;
+  height: 32px;
+  margin: 0;
+  padding: var(--xs) 10px;
+  border: 0;
+  background-color: var(--BackgroundCard);
+  display: flex;
+  align-items: center;
+  
+}
+
+.modal_add-firend-button img {
+  margin: 2px var(--xxs) 2px 2px;
+  width: 12px;
+  height: 12px;
+}
+
+p {
+  margin: 0;
+  padding-left: 2px;
+  padding-right: 2px;
+  line-height: 20px;
+  font-family: "Inter";
+  font-weight: 500;
+  letter-spacing: -0,6%;
+  color: var(--BackgroundForegroundContrast);
+}
+
+select {
+  background-color: var(--BackgroundCard);
+  color:var(--ForegroundContrast-tertiary);
+  box-sizing: border-box;
+  margin: 0;
+  height: 32px;
+  border: 1px solid var(--ContrastFade);
+  border-radius: var(--s);
+  padding: var(--xs) var(--xxs) var(--xs) var(--m);
+  font-family: 'Inter';
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: -0.6%;
+}
+
+.footer {
+  padding: var(--s) var(--xxxl) var(--xxxl) var(--xxxl);
+  display: flex;
+  gap: var(--l);
+}
+
+.reset-button {
+  width: 67px;
+  height: 32px;
+  padding: var(--xs) 10px;
+  border: 0;
+  border-radius: var(--s);
+  background-color: var(--BackgroundContrast-fade);
+}
+
+.submit-button {
+  width: 79px;
+  height: 32px;
+  padding: var(--xs) 10px;
+  border: 0;
+  border-radius: var(--s);
+  background-color: var(--BackgroundContrast);
+}
+
+.submit-button p {
+  color: var(--BackgroundCard);
+}
